@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Brilliant Minds Preschool</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <a href="index.html">
+      <img src="logo.png.jpeg" alt="Brilliant Minds Preschool logo" />
+    </a>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="our-story.html">Our story</a>
+      <a href="what-we-do.html">What we do</a>
+      <a href="school-life.html">School life</a>
+    </nav>
+
+   <a href="index.html#join" class="btn">Come visit us</a>
+  </header>
+  <main>
+  <section class="hero">
+
+    <div class="hero-text">
+      <p class="eyebrow">Toddlers · ECD A · ECD B</p>
+
+      <h1>
+        Like flowers,<br />
+        they <span class="accent">unfold.</span>
+      </h1>
+
+      <p class="lead">
+        Preparing young learners to fit in the 21st century, in a
+        caring Christian environment with qualified teachers.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#join" class="btn">Enrol your child</a>
+        <a href="#what-we-do" class="text-link">Explore our classes</a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="arch">
+  <img src="hero.jpeg" alt="Children of Brilliant Minds Preschool playing outdoors in their uniforms" />
+</div>
+      <div class="tilt-card">
+        <strong>Music. Sports. Gymnastics.</strong>
+        <span>and computers too.</span>
+      </div>
+    </div>
+
+  </section>
+  <section class="values" id="what-we-do">
+
+  <div class="values-intro">
+    <p class="eyebrow">What we stand for</p>
+    <h2>Eight reasons parents choose us.</h2>
+  </div>
+
+  <ul class="values-list">
+    <li><span class="num">01</span> Strict English environment</li>
+    <li><span class="num">02</span> Highly qualified teachers</li>
+    <li><span class="num">03</span> Excellent environment and facilities</li>
+    <li><span class="num">04</span> Christian environment</li>
+    <li><span class="num">05</span> Computers, music and art</li>
+    <li><span class="num">06</span> Transport available</li>
+    <li><span class="num">07</span> Half and full day services</li>
+    <li><span class="num">08</span> Highly nutritious meals</li>
+  </ul>
+
+</section>
+<section class="classes" id="classes">
+
+  <p class="eyebrow">Our classes</p>
+  <h2>A place for every stage.</h2>
+
+  <div class="classes-grid">
+
+    <article class="class-col">
+      <p class="class-age">Ages: Below the age of 3</p>
+      <h3>Toddlers</h3>
+      <p>Gentle first steps away from home, with songs, play and plenty of care.</p>
+    </article>
+
+    <article class="class-col">
+      <p class="class-age">Ages: 3-4 years</p>
+      <h3>ECD A</h3>
+      <p>Building early reading, counting and confidence through play and music.</p>
+    </article>
+
+    <article class="class-col">
+      <p class="class-age">Ages: 4-5years</p>
+      <h3>ECD B</h3>
+      <p>Getting ready for primary school, with English, computers and creative work.</p>
+    </article>
+
+  </div>
+
+</section>
+<section class="activities">
+
+  <p class="eyebrow">Beyond the classroom</p>
+
+  <ul class="activities-list">
+    <li>Sports</li>
+    <li>Music</li>
+    <li>Gymnastics</li>
+    <li>Computers</li>
+  </ul>
+
+</section>
+<section class="join" id="join">
+
+  <div class="join-intro">
+    <p class="eyebrow">Join us</p>
+    <h2>Let's get your child started.</h2>
+    <p class="lead">
+      Fill in the form and we will contact you to arrange a visit. Please
+      don't send ID numbers or medical details here. We will ask for those
+      in person.
+    </p>
+  </div>
+
+  <form class="join-form" id="join-form" action="https://api.web3forms.com/submit" method="POST">
+
+  <input type="hidden" name="access_key" value="66f1741d-74e4-4e34-a3fb-0795ec4173d5" />
+  <input type="hidden" name="subject" value="New enquiry from the website" />
+  <input type="hidden" name="from_name" value="Brilliant Minds website" />
+  <input type="checkbox" name="botcheck" style="display: none" tabindex="-1" autocomplete="off" />
+    <div class="field">
+      <label for="child-name">Child's full name</label>
+      <input type="text" id="child-name" name="child_name" required />
+    </div>
+
+    <div class="field-row">
+      <div class="field">
+        <label for="child-dob">Child's date of birth</label>
+        <input type="date" id="child-dob" name="child_dob" required />
+      </div>
+
+      <div class="field">
+        <label for="class">Class</label>
+        <select id="class" name="class" required>
+          <option value="">Choose a class</option>
+          <option>Toddlers</option>
+          <option>ECD A</option>
+          <option>ECD B</option>
+          <option>Not sure yet</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="field-row">
+      <div class="field">
+        <label for="day-type">Half day or full day</label>
+        <select id="day-type" name="day_type" required>
+          <option value="">Choose one</option>
+          <option>Half day</option>
+          <option>Full day</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="start-date">Preferred start date</label>
+        <input type="date" id="start-date" name="start_date" />
+      </div>
+    </div>
+
+    <div class="field">
+      <label for="parent-name">Parent or guardian's name</label>
+      <input type="text" id="parent-name" name="parent_name" required />
+    </div>
+
+    <div class="field-row">
+      <div class="field">
+        <label for="phone">Phone number</label>
+        <input type="tel" id="phone" name="phone" required />
+      </div>
+
+      <div class="field">
+        <label for="email">Email address</label>
+        <input type="email" id="email" name="email" required />
+      </div>
+    </div>
+
+    <div class="field">
+      <label for="message">Anything you'd like us to know (optional)</label>
+      <textarea id="message" name="message" rows="4"></textarea>
+    </div>
+
+    <label class="consent">
+      <input type="checkbox" name="consent" required />
+      I agree that Brilliant Minds Preschool may contact me about this
+      enquiry and use these details only for that purpose.
+    </label>
+
+    <button type="submit" class="btn">Send enquiry</button>
+      <p class="form-status" id="form-status"></p>
+
+  </form>
+
+</section>
+</main>
+<footer class="site-footer">
+
+  <div class="footer-top">
+    <div class="footer-brand">
+      <p class="footer-name">Brilliant Minds Preschool</p>
+      <p class="footer-motto">Like flowers, they unfold.</p>
+    </div>
+
+    <div class="footer-col">
+      <p class="footer-label">Visit us</p>
+      <p>Centre 1: 310 Hobhouse1,Mutare</p>
+      <p>Centre 2: 8 Bishop Westlea, Mutare</p>
+    </div>
+
+    <div class="footer-col">
+      <p class="footer-label">Get in touch</p>
+      <p>Phone: 0772934243</p>
+      <p>Email:brilliantminds1@gmail.com</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 Brilliant Minds Preschool</p>
+    <a href="index.html">Back to top ↑</a>
+  </div>
+
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
